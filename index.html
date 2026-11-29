@@ -1,24 +1,66 @@
-<html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Guide how to be loved</title>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     <style>
+        @keyframes fadeUp {
+            from {
+                opacity:0;
+                scale:0.94;
+            }
+            to {
+                opacity:1;
+                scale:1;
+            }
+        }
+
+
+        @keyframes textShine {
+            0%{background-position:0% center;}
+            100%{background-position:300% center;} 
+        }
+
         html {
             background: rgb(6, 8, 31);
-
             scroll-behavior: smooth;
         }
 
         h1 {
-            color: rgb(175, 175, 212);
-
             text-align: center;
-
-            font-size: 70px;
+            font-size: 64px;
+            opacity:0;
+            animation:fadeUp 0.8s ease 0.2s forwards, textShine 6s linear infinite;
+            background:linear-gradient(90deg, #c084fc, #66fcf1,#818cf8,#c084fc);
+            background-size:300% auto;
+            -webkit-background-clip:text;
+            color: transparent;
+            filter:drop-shadow(0 0 18px rgba(102,252,241,0.25));
+            opacity:0;
         }
 
 
         p {
             color: rgb(175, 175, 212);
-
             font-size: 24px;
+            opacity:0;
+            animation:fadeUp 0.8s ease 0.2s forwards;
         }
 
     
@@ -27,16 +69,13 @@
     img {
 
         width: 300px;
-
         height: auto;
-
         display: block;
-
         margin-left: auto;
-
         margin-right: auto;
-
         border-radius: 20px;
+        opacity:0;
+        animation:fadeUp 0.8s ease 0.2s forwards;
 
     
     }
@@ -55,18 +94,26 @@
     .slpbox { 
 
         overflow: auto;
-
-        background:rgb(9, 13, 42);
-
+        background:rgba(15,20,55,0.45);
+        backdrop-filter:blur(12px);
         padding: 20px;
-
         margin-top: 15px;
-
         border-radius: 25px;
+        margin-bottom: 35px;
+        border-radius: 25px;
+        color:#c5c6c7;
+        border:1px solid rgba(255,255,255,0.12);
+        transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+        opacity:0;
+        animation:fadeUp 0.8s ease 0.2s forwards;
 
-        color:rgb(110, 113, 158);
+    }
 
-         margin-bottom: 35px;
+    .slpbox:hover {
+        transform: translateY(-6px);
+        border-color: #66fcf1;
+        box-shadow:0 10px 30px rgba(102,252,241,0.15);
+        transform: translateY(-4px) !important;
 
     }
 
@@ -105,17 +152,28 @@
 
 
     nav a {
+        display: inline-block;
+
         background: rgb(23, 43, 82);
-
         color: rgb(220, 221, 228);
-
-        padding: 8px 16px;
-
+        padding: 10px 20px;
         border-radius: 15px;
-
         text-decoration: none;
+        transition:transform 0.3s ease,background 0.3s, box-shadow 0.3s ease, color 0.3s ease;
+        opacity:0;
+        animation:fadeUp 0.8s ease 0.2s forwards;
 
-        transition: background 0.3s ease;
+    }
+
+
+
+    nav a:hover {
+        transform: translateY(-4px);
+        background:#66fcf1;
+        color:#06081f;
+        box-shadow: 0 6px 20px rgba(102,252,241,0.4);
+        transform: translateY(-4px) !important;
+
     }
 
     .slpbox .faceshapes {
@@ -147,6 +205,80 @@
         color: aquamarine;
     }
 
+    body {
+        font-family: 'Segoe UI',sans-serif;
+        max-width:1250px;
+        margin:0 auto;
+        padding:20px;
+
+    }
+
+
+    .spark {
+        position: fixed;
+        top:50%;
+        left:50%;
+        width:8px;
+        height:8px;
+        background:#66fcf1;
+        border-radius:50%;
+        box-shadow:0 0 12px #66fcf1, 0 0 24px #a78bfa;
+        pointer-events: none;
+        z-index:9999;
+        animation:flyOut 1.4s ease-out forwards;
+    }
+
+
+    @keyframes flyOut {
+        0% {
+            transform: translate(0, 0) scale(1);
+            opacity:1;
+        }
+        100% {
+            transform: translate(var(--x),var(--y)) scale(0);
+            opacity:0;
+        }
+    }
+
+
+
+    .aurora-waves {
+        position: fixed;
+        top:0;
+        left:0;
+        width:100%;
+        height:100%;
+        z-index:-1;
+        pointer-events: none;
+        background:linear-gradient(
+            125deg,
+            rgba(6, 8, 31, 1) 0%,
+            rgba(88, 28, 135, 0.44) 30%,
+            rgba(102, 252, 241, 0.31) 55%,
+            rgba(30, 58, 138, 0.3) 80%,
+            rgba(6, 8, 31, 1) 100%
+            
+        );
+        background-size: 300% 300%;
+        animation:waveFlow 8s ease-in-out infinite alternate;
+    }
+
+
+    @keyframes waveFlow{
+        0% {
+            background-position:0% 50%;
+        }
+        50% {
+            background-position: 100% 50%;
+        }
+        100% {
+            background-position: 0% 50%;
+        }
+    }
+
+
+
+
     
 
     
@@ -154,6 +286,9 @@
 
     
     </style>
+    </head>
+    <body>
+        <div class="aurora-waves"></div>
     <h1>Гайд на уход за собой/мега софтмакс</h1>
     <img src="kitty.jpg">
     <p>Внешний вид — это отражение вашего здоровья, дисциплины и отношения к себе. Мега софтмакс — это самый доступный и безопасный способ прокачать свою привлекательность на максимум. Вместо радикальных вмешательств этот подход использует регулярный уход, правильные привычки и работу над стилем, позволяя раскрыть ваш природный потенциал без операций и рисков<p>
@@ -226,10 +361,26 @@
 
 <footer>
 
-    <r>Конец гайда.</r>
+    <r>конец гайда</r>
 
 </footer>
 
+<script>
+    for (let i = 0; i < 35; i++) {
+        let spark = document.createElement('div');
+        spark.className = 'spark';
+
+        let x = (Math.random() - 0.5) * 1000 + 'px';
+        let y = (Math.random() - 0.5) * 800 + 'px';
+        spark.style.setProperty('--x',x);
+        spark.style.setProperty('--y',y);
+
+        document.body.appendChild(spark);
+
+        setTimeout(() => spark.remove(), 1400);
 
 
+    } 
+</script>
+</body>
 </html>
