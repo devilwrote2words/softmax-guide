@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e1013">
+  <meta name="description" content="KRONOS DETAILING — защита кузова, полировка, керамика и уход за автомобилем в Минске.">
+  <title>KRONOS DETAILING — защита и глянец в Минске</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <canvas class="wind-tunnel" aria-hidden="true"></canvas>
+  <div class="page-grain" aria-hidden="true"></div>
+  <div class="shell">
+    <header class="site-header">
+      <a class="back-link" href="../../index.html"><span aria-hidden="true">←</span> Назад в портфолио</a>
+      <a class="brand" href="#top" aria-label="KRONOS DETAILING — на главную">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M8 29 20 8l13 22H8Z"/><path d="m17 24 6-10 6 10H17Z"/><path d="M12 34h21"/></svg></span>
+        <span class="brand-type"><strong>KRONOS</strong><small>DETAILING · MINSK</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#result">Результат</a><a href="#calculator">Услуги и смета</a><a href="#contacts">Контакты</a>
+      </nav>
+      <a class="header-cta" href="#calculator">Рассчитать <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-watermark" aria-hidden="true">KRONOS <span>// 9H</span></div>
+        <div class="hero-editorial reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span> [ БОКС №04 // МИНСК · ЗАЩИТА И РЕСТАВРАЦИЯ ЛКП ]</p>
+          <h1><span>КУЗОВ В БРОНЕ.</span><em>ГЛЯНЕЦ КАК ИЗ САЛОНА.</em></h1>
+          <div class="hero-lower">
+            <div class="hero-offer">
+              <p>Оклеиваем зоны риска полиуретаном, убираем паутинку царапин и закрываем кузов керамикой с официальной гарантией в договоре.</p>
+              <a class="button button-primary hero-button" href="#calculator">Рассчитать стоимость <span aria-hidden="true">↘</span></a>
+            </div>
+            <div class="hero-facts" aria-label="Технические спецификации">
+              <div><b>ПЛЁНКА:</b><span>200 МКР ПОЛИУРЕТАН</span></div>
+              <div><b>СОСТАВЫ:</b><span>КЕРАМИКА 9H PRO</span></div>
+              <div><b>ЛОКАЦИЯ:</b><span>МИНСК · ЗАКРЫТЫЙ БОКС</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="comparison section-block" id="result">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> ПОЛИРОВКА + КЕРАМИКА</p><h2>Разница — <em>на поверхности</em></h2></div>
+          <p>Один кузов. Два состояния. Потяните разделитель, чтобы увидеть эффект обработки.</p>
+        </div>
+        <div class="compare-frame reveal" data-compare style="--split: 50%">
+          <div class="compare-art compare-before" aria-hidden="true">
+            <div class="art-label"><span>ДО</span> ЗАВОДСКОЙ ЛАК</div>
+            <div class="hood-scene">
+              <div class="hood-light"></div><div class="hood-shape"></div>
+              <div class="reflection-bars" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="scratch scratch-one"></div><div class="scratch scratch-two"></div><div class="scratch scratch-three"></div>
+              <div class="hood-badge">МИКРОЦАРАПИНЫ<br><b>ПАУТИНКА ЛАКА</b></div>
+            </div>
+            <span class="art-bottom">МАТОВОСТЬ · СЛЕДЫ ПОЛИРОВКИ · ОКИСЛЕНИЕ</span>
+          </div>
+          <div class="compare-art compare-after" aria-hidden="true">
+            <div class="art-label"><span>ПОСЛЕ</span> КЕРАМИКА 9H</div>
+            <div class="hood-scene">
+              <div class="hood-light"></div><div class="hood-shape"></div>
+              <div class="reflection-bars" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="gloss-sweep"></div>
+              <div class="hood-badge">ЗЕРКАЛЬНЫЙ БЛЕСК<br><b>ГИДРОФОБНЫЙ СЛОЙ</b></div>
+            </div>
+            <span class="art-bottom">ГЛУБИНА ЦВЕТА · ЗАЩИТА 9H</span>
+          </div>
+          <div class="compare-divider" aria-hidden="true"><span>↔</span></div>
+          <label class="compare-control"><span class="sr-only">Сравнить результат до и после</span><input type="range" min="0" max="100" value="50" aria-label="Передвинуть разделитель сравнения"></label>
+          <div class="compare-note"><span class="orange-dot"></span> Результат полировки и керамики 9H</div>
+        </div>
+      </section>
+
+      <section class="calculator section-block" id="calculator">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> ПЕРСОНАЛЬНАЯ СМЕТА</p><h2>Соберите <em>свой пакет</em></h2></div>
+          <p>Выберите автомобиль и услуги. Предварительная стоимость появится сразу — точную подтвердим после осмотра.</p>
+        </div>
+        <fieldset class="step-group vehicle-step reveal">
+          <legend><span class="step-number">1</span><span>Класс автомобиля</span><small>ВЛИЯЕТ НА СТОИМОСТЬ</small></legend>
+          <div class="vehicle-options">
+            <label class="vehicle-option is-selected"><input type="radio" name="vehicle" value="1" data-label="Седан / Купе" checked><span class="vehicle-icon" aria-hidden="true">▱</span><span><b>Седан / Купе</b><small>коэффициент ×1.0</small></span><i class="option-check"></i></label>
+            <label class="vehicle-option"><input type="radio" name="vehicle" value="1.2" data-label="Кроссовер"><span class="vehicle-icon vehicle-icon-tall" aria-hidden="true">▱</span><span><b>Кроссовер</b><small>коэффициент ×1.2</small></span><i class="option-check"></i></label>
+            <label class="vehicle-option"><input type="radio" name="vehicle" value="1.35" data-label="Внедорожник / Минивэн"><span class="vehicle-icon vehicle-icon-box" aria-hidden="true">▰</span><span><b>Внедорожник / Минивэн</b><small>коэффициент ×1.35</small></span><i class="option-check"></i></label>
+          </div>
+        </fieldset>
+        <div class="calculator-layout">
+          <div class="builder-panel reveal">
+            <fieldset class="step-group service-group">
+              <legend><span class="step-number">2</span><span>Выберите услуги</span><small>МОЖНО НЕСКОЛЬКО</small></legend>
+              <div class="service-options">
+                <label class="service-option"><input type="checkbox" value="320" data-name="Глубокая полировка кузова" data-days="1"><span class="service-check" aria-hidden="true"></span><span class="service-info"><b>Глубокая полировка кузова</b><small>Убираем потускнение и следы эксплуатации</small></span><strong>от 320 BYN</strong></label>
+                <label class="service-option"><input type="checkbox" value="450" data-name="Керамическое покрытие 9H в 2 слоя" data-days="2"><span class="service-check" aria-hidden="true"></span><span class="service-info"><b>Керамическое покрытие 9H в 2 слоя</b><small>Защита, гидрофобность и глубина цвета</small></span><strong>от 450 BYN</strong></label>
+                <label class="service-option"><input type="checkbox" value="580" data-name="Оклейка зон риска бронеплёнкой" data-days="3"><span class="service-check" aria-hidden="true"></span><span class="service-info"><b>Оклейка зон риска бронеплёнкой</b><small>Полиуретановая плёнка на уязвимые детали</small></span><strong>от 580 BYN</strong></label>
+                <label class="service-option"><input type="checkbox" value="240" data-name="Детейлинг-химчистка салона с озонацией" data-days="1"><span class="service-check" aria-hidden="true"></span><span class="service-info"><b>Детейлинг-химчистка салона</b><small>Глубокая чистка и озонация против запахов</small></span><strong>от 240 BYN</strong></label>
+                <label class="service-option"><input type="checkbox" value="80" data-name="Антидождь на все стёкла" data-days="1"><span class="service-check" aria-hidden="true"></span><span class="service-info"><b>Антидождь на все стёкла</b><small>Чистая видимость в любую погоду</small></span><strong>от 80 BYN</strong></label>
+              </div>
+            </fieldset>
+          </div>
+
+          <aside class="estimate-panel reveal" aria-labelledby="estimate-title">
+            <div class="estimate-top"><span class="estimate-kicker">ВАША СМЕТА</span><span class="estimate-live"><i></i> LIVE CALC</span></div>
+            <h3 id="estimate-title">План ухода<br>за автомобилем</h3>
+            <div class="estimate-vehicle"><span class="mini-car" aria-hidden="true">▱</span><span id="vehicle-label">Седан / Купе</span><span id="vehicle-factor">×1.0</span></div>
+            <div class="estimate-list" id="estimate-list" aria-live="polite"><p class="empty-state">Выберите услуги слева,<br>чтобы собрать смету.</p></div>
+            <div class="estimate-total"><span>Предварительная стоимость</span><strong id="total-price">0 <small>BYN</small></strong></div>
+            <div class="estimate-duration"><span>Ориентировочное время</span><b id="duration-label">—</b></div>
+            <form class="lead-form" id="lead-form">
+              <p class="form-heading">Записаться на консультацию <span>1—3</span></p>
+              <label><span class="sr-only">Ваше имя</span><input name="name" autocomplete="name" placeholder="Ваше имя" required minlength="2"></label>
+              <label><span class="sr-only">Марка и модель автомобиля</span><input name="car" placeholder="Марка автомобиля" required minlength="2"></label>
+              <label><span class="sr-only">Телефон или Telegram</span><input name="contact" placeholder="Телефон или Telegram" required minlength="3"></label>
+              <button class="button button-primary submit-button" type="submit">Получить расчёт <span aria-hidden="true">↗</span></button>
+              <small class="privacy-note">Демо-форма: заявка показывается на экране и никуда не отправляется.</small>
+            </form>
+            <div class="success-panel" id="success-panel" role="status" aria-live="polite" hidden>
+              <span class="success-icon">✓</span><p class="estimate-kicker">ЗАПРОС СОЗДАН</p><h4>Спасибо, <span id="success-name"></span></h4>
+              <p>Демо-заявка <strong id="ticket-number"></strong> собрана. Специалист уточнит состояние автомобиля и подтвердит смету.</p>
+              <div class="success-summary"><span id="success-car"></span><b id="success-price"></b></div>
+              <button type="button" class="text-button" id="edit-request">Изменить смету <span aria-hidden="true">↗</span></button>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contacts">
+      <div class="footer-cta">
+        <p class="eyebrow"><span class="eyebrow-line"></span> KRONOS DETAILING · MINSK</p>
+        <h2>ГОТОВЫ ВЕРНУТЬ КУЗОВУ <em>ЗЕРКАЛЬНЫЙ БЛЕСК?</em></h2>
+        <a class="button button-primary" href="tel:+375296401988">Записаться на осмотр <span aria-hidden="true">↗</span></a>
+      </div>
+      <address class="footer-contact">
+        <div><span>АДРЕС</span><b>г. Минск, пр-т Победителей, 108 (Бокс 4)</b></div>
+        <div><span>ТЕЛЕФОН</span><a href="tel:+375296401988">+375 (29) 640-19-88</a></div>
+        <div><span>ГРАФИК</span><b>Ежедневно с 10:00 до 21:00 по предварительной записи</b></div>
+      </address>
+      <p class="footer-note">KRONOS DETAILING MINSK · Защита кузова и полировка</p>
+    </footer>
+  </div>
+</body>
+</html>
